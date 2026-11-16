@@ -18,7 +18,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Theo Reimmer',
-    maintainer_email='you@example.com',
+    maintainer_email='petreimmer@gmail.com',
     description='TurtleBot3 AutoRace Part I: camera-only lane following',
     license='MIT',
     tests_require=['pytest'],

@@ -1,0 +1,12 @@
+
+VALIDATION images (lane error is wrong by more than 0.15 = bad frame)
+                        images   found  mean err  95% below  bad frames
+Part 1 HSV detector         61      61     0.059      0.178           5
+U-Net                       61      61     0.013      0.041           0
+
+TEST images (lane error is wrong by more than 0.15 = bad frame)
+                        images   found  mean err  95% below  bad frames
+Part 1 HSV detector         14      14     0.241      1.065           5
+U-Net                       14      14     0.013      0.031           0
+
+time per image: HSV 3.9 ms    U-Net 6.9 ms (on cuda)

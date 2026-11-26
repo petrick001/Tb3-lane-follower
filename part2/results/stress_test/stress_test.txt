@@ -1,0 +1,9 @@
+Stress test on 75 validation and test images. Bad frame = lane error wrong by more than 0.15 (or no lane found).
+
+condition                           Part 1 HSV                  U-Net v1          U-Net v2 (light)
+                       bad frames   mean error   bad frames   mean error   bad frames   mean error
+original                        10/75    0.093                0/75    0.012                0/75    0.013   
+left half dark                  22/75    0.141                0/75    0.013                0/75    0.013   
+right half dark                 40/75    0.317                0/75    0.012                0/75    0.013   
+whole image dark                31/75    0.690                0/75    0.013                0/75    0.013   
+floor glare                      7/75    0.064                0/75    0.012                0/75    0.013   

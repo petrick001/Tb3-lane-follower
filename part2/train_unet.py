@@ -49,6 +49,29 @@ def add_glare(image):
     return np.clip(result, 0, 255).astype(np.uint8)
 
 
+def add_uneven_light(image):
+    """Make one side of the picture darker and the other side brighter, like a room with only some lights on.
+
+    A smooth brightness map goes from dark to bright along a random direction. Sometimes the change is
+    soft, sometimes it is sharp (like the edge of a shadow).
+    """
+    height, width = image.shape[:2]
+    angle = random.uniform(0, 2 * np.pi)                      # direction of the change
+    ys, xs = np.mgrid[0:height, 0:width].astype(np.float32)
+    position = (xs / width - 0.5) * np.cos(angle) + (ys / height - 0.5) * np.sin(angle)
+    position = (position - position.min()) / (position.max() - position.min() + 1e-6)   # 0 ... 1
+
+    if random.random() < 0.5:                                 # sharp change: a shadow edge
+        edge = random.uniform(0.3, 0.7)
+        steepness = random.uniform(5, 25)
+        position = 1.0 / (1.0 + np.exp(-steepness * (position - edge)))
+
+    dark = random.uniform(0.25, 0.8)                          # brightness factor of the dark side
+    bright = random.uniform(1.0, 1.4)                         # brightness factor of the bright side
+    gain = dark + (bright - dark) * position
+    return np.clip(image.astype(np.float32) * gain[:, :, None], 0, 255).astype(np.uint8)
+
+
 def augment(image, mask):
     """Randomly change one training image (and its mask) so the model sees many conditions.
 
@@ -82,6 +105,9 @@ def augment(image, mask):
         image = image * np.array([random.uniform(0.85, 1.15) for _ in range(3)], dtype=np.float32)
 
     image = np.clip(image, 0, 255).astype(np.uint8)
+
+    if random.random() < 0.5:                  # only some lights on: one side darker
+        image = add_uneven_light(image)
 
     if random.random() < 0.5:                  # exposure (gamma)
         gamma = random.uniform(0.6, 1.6)

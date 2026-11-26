@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """ROS2 node: camera image -> lane error -> /cmd_vel   (runs on the remote PC)."""
+import os
+import sys
 import time
 
 import cv2
@@ -41,6 +43,10 @@ class LaneFollower(Node):
         self.declare_parameter('debug_every', 3)              # show the debug view every Nth frame (1 = every frame)
         self.declare_parameter('lost_hold_frames', 5)         # keep last command this many frames
         self.declare_parameter('lost_recover_w', 0.0)         # rad/s turn toward last side when lost (0 = just stop)
+        # which detector finds the lines: 'hsv' (Part 1) or 'unet' (Part 2)
+        self.declare_parameter('detector', 'hsv')
+        self.declare_parameter('unet_weights', '')
+        self.declare_parameter('torch_site_packages', '~/venvs/lane_unet/lib/python3.10/site-packages')
         # detector
         self.declare_parameter('proc_width', d.proc_width)
         self.declare_parameter('yellow_h', list(d.yellow_h))
@@ -63,6 +69,22 @@ class LaneFollower(Node):
 
         self.det = self._build_detector_params()
         self.ctrl = PDController(self._build_control_params())
+
+        # ---- optional U-Net detector (Part 2) ---------------------------------
+        self.unet = None
+        if self.get_parameter('detector').value == 'unet':
+            # PyTorch is installed in the lane_unet environment. Make it importable.
+            # It goes at the FRONT of the search path: PyTorch needs newer versions of some
+            # small libraries (for example sympy) than the ones installed on the system.
+            site = os.path.expanduser(self.get_parameter('torch_site_packages').value)
+            if os.path.isdir(site) and site not in sys.path:
+                sys.path.insert(0, site)
+            weights = os.path.expanduser(self.get_parameter('unet_weights').value)
+            if not os.path.isfile(weights):
+                raise FileNotFoundError('unet_weights not found: %s' % weights)
+            from tb3_lane_follower.unet_detector import UNetDetector
+            self.unet = UNetDetector(weights)
+            self.get_logger().info('U-Net detector loaded on %s: %s' % (self.unet.device, weights))
 
         # ---- I/O ------------------------------------------------------------
         topic = self.get_parameter('image_topic').value
@@ -137,7 +159,10 @@ class LaneFollower(Node):
         dt = 0.0 if self.last_t is None else now - self.last_t
         self.last_t, self.last_img_t = now, now
 
-        res = detect(bgr, self.det, draw=True)
+        if self.unet is not None:
+            res = self.unet.detect(bgr, self.det, draw=True)     # Part 2: U-Net
+        else:
+            res = detect(bgr, self.det, draw=True)               # Part 1: colour thresholds
 
         if res.error is not None:
             self.lost = 0

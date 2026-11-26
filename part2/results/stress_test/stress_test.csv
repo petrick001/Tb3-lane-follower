@@ -1,0 +1,376 @@
+split,image,condition,mistake Part 1 HSV,mistake U-Net v1,mistake U-Net v2 (light)
+val,tb3_autorace_bag_lights_off__000002.png,original,0.0625,0.0172,0.0250
+val,tb3_autorace_bag_lights_off__000002.png,left half dark,0.2063,0.0156,0.0234
+val,tb3_autorace_bag_lights_off__000002.png,right half dark,0.2619,0.0094,0.0156
+val,tb3_autorace_bag_lights_off__000002.png,whole image dark,2.0000,0.0094,0.0156
+val,tb3_autorace_bag_lights_off__000002.png,floor glare,0.2672,0.0187,0.0250
+val,tb3_autorace_bag_lights_off__000005.png,original,0.4491,0.0047,0.0031
+val,tb3_autorace_bag_lights_off__000005.png,left half dark,0.0509,0.0016,0.0016
+val,tb3_autorace_bag_lights_off__000005.png,right half dark,2.0000,0.0047,0.0031
+val,tb3_autorace_bag_lights_off__000005.png,whole image dark,2.0000,0.0016,0.0016
+val,tb3_autorace_bag_lights_off__000005.png,floor glare,0.4491,0.0047,0.0031
+val,tb3_autorace_bag_lights_off__000006.png,original,0.0000,0.0000,0.0000
+val,tb3_autorace_bag_lights_off__000006.png,left half dark,2.0000,0.0000,0.0000
+val,tb3_autorace_bag_lights_off__000006.png,right half dark,0.0000,0.0000,0.0000
+val,tb3_autorace_bag_lights_off__000006.png,whole image dark,2.0000,0.0000,0.0000
+val,tb3_autorace_bag_lights_off__000006.png,floor glare,0.0000,0.0000,0.0000
+val,tb3_autorace_bag_lights_off__000009.png,original,0.4850,0.0063,0.0031
+val,tb3_autorace_bag_lights_off__000009.png,left half dark,0.2006,0.0031,0.0000
+val,tb3_autorace_bag_lights_off__000009.png,right half dark,2.0000,0.0063,0.0031
+val,tb3_autorace_bag_lights_off__000009.png,whole image dark,2.0000,0.0000,0.0000
+val,tb3_autorace_bag_lights_off__000009.png,floor glare,0.0975,0.0031,0.0031
+val,tb3_autorace_bag_lights_off__000029.png,original,0.0062,0.0031,0.0031
+val,tb3_autorace_bag_lights_off__000029.png,left half dark,0.0212,0.0031,0.0031
+val,tb3_autorace_bag_lights_off__000029.png,right half dark,0.0712,0.0031,0.0000
+val,tb3_autorace_bag_lights_off__000029.png,whole image dark,2.0000,0.0031,0.0016
+val,tb3_autorace_bag_lights_off__000029.png,floor glare,0.0275,0.0031,0.0031
+val,tb3_autorace_bag_lights_off__000036.png,original,0.0063,0.0062,0.0047
+val,tb3_autorace_bag_lights_off__000036.png,left half dark,0.1844,0.0062,0.0047
+val,tb3_autorace_bag_lights_off__000036.png,right half dark,0.1306,0.0062,0.0031
+val,tb3_autorace_bag_lights_off__000036.png,whole image dark,0.1438,0.0062,0.0062
+val,tb3_autorace_bag_lights_off__000036.png,floor glare,0.0078,0.0031,0.0047
+val,tb3_autorace_bag_lights_off__000041.png,original,0.0156,0.0094,0.0031
+val,tb3_autorace_bag_lights_off__000041.png,left half dark,0.0462,0.0063,0.0063
+val,tb3_autorace_bag_lights_off__000041.png,right half dark,0.4594,0.0094,0.0047
+val,tb3_autorace_bag_lights_off__000041.png,whole image dark,0.3125,0.0063,0.0063
+val,tb3_autorace_bag_lights_off__000041.png,floor glare,0.0187,0.0094,0.0031
+val,tb3_autorace_bag_lights_off__000043.png,original,0.0094,0.0125,0.0172
+val,tb3_autorace_bag_lights_off__000043.png,left half dark,0.0275,0.0156,0.0172
+val,tb3_autorace_bag_lights_off__000043.png,right half dark,0.0025,0.0125,0.0187
+val,tb3_autorace_bag_lights_off__000043.png,whole image dark,0.0413,0.0156,0.0187
+val,tb3_autorace_bag_lights_off__000043.png,floor glare,0.0000,0.0125,0.0187
+val,tb3_autorace_bag_lights_off__000051.png,original,0.0156,0.0031,0.0094
+val,tb3_autorace_bag_lights_off__000051.png,left half dark,0.3594,0.0031,0.0062
+val,tb3_autorace_bag_lights_off__000051.png,right half dark,0.1587,0.0031,0.0047
+val,tb3_autorace_bag_lights_off__000051.png,whole image dark,0.1775,0.0031,0.0031
+val,tb3_autorace_bag_lights_off__000051.png,floor glare,0.0156,0.0031,0.0109
+val,tb3_autorace_bag_lights_on_2__000003.png,original,0.0250,0.0156,0.0156
+val,tb3_autorace_bag_lights_on_2__000003.png,left half dark,0.0100,0.0156,0.0156
+val,tb3_autorace_bag_lights_on_2__000003.png,right half dark,0.0400,0.0156,0.0156
+val,tb3_autorace_bag_lights_on_2__000003.png,whole image dark,0.0406,0.0156,0.0156
+val,tb3_autorace_bag_lights_on_2__000003.png,floor glare,0.0312,0.0156,0.0156
+val,tb3_autorace_bag_lights_on_2__000011.png,original,0.0187,0.0219,0.0219
+val,tb3_autorace_bag_lights_on_2__000011.png,left half dark,0.0400,0.0219,0.0250
+val,tb3_autorace_bag_lights_on_2__000011.png,right half dark,0.0087,0.0219,0.0219
+val,tb3_autorace_bag_lights_on_2__000011.png,whole image dark,0.0062,0.0219,0.0250
+val,tb3_autorace_bag_lights_on_2__000011.png,floor glare,0.0187,0.0219,0.0219
+val,tb3_autorace_bag_lights_on_2__000016.png,original,0.0109,0.0141,0.0141
+val,tb3_autorace_bag_lights_on_2__000016.png,left half dark,0.0259,0.0141,0.0172
+val,tb3_autorace_bag_lights_on_2__000016.png,right half dark,0.0041,0.0156,0.0156
+val,tb3_autorace_bag_lights_on_2__000016.png,whole image dark,0.0703,0.0109,0.0156
+val,tb3_autorace_bag_lights_on_2__000016.png,floor glare,0.0022,0.0141,0.0141
+val,tb3_autorace_bag_lights_on__000002.png,original,0.0344,0.0016,0.0031
+val,tb3_autorace_bag_lights_on__000002.png,left half dark,0.2437,0.0031,0.0016
+val,tb3_autorace_bag_lights_on__000002.png,right half dark,0.1775,0.0031,0.0031
+val,tb3_autorace_bag_lights_on__000002.png,whole image dark,0.0906,0.0031,0.0031
+val,tb3_autorace_bag_lights_on__000002.png,floor glare,0.0344,0.0031,0.0016
+val,tb3_autorace_bag_lights_on__000009.png,original,0.0125,0.0062,0.0062
+val,tb3_autorace_bag_lights_on__000009.png,left half dark,0.1281,0.0062,0.0062
+val,tb3_autorace_bag_lights_on__000009.png,right half dark,0.1650,0.0031,0.0031
+val,tb3_autorace_bag_lights_on__000009.png,whole image dark,0.0656,0.0000,0.0031
+val,tb3_autorace_bag_lights_on__000009.png,floor glare,0.0000,0.0062,0.0062
+val,tb3_autorace_bag_lights_on__000011.png,original,0.0563,0.0156,0.0125
+val,tb3_autorace_bag_lights_on__000011.png,left half dark,0.1369,0.0188,0.0125
+val,tb3_autorace_bag_lights_on__000011.png,right half dark,0.0306,0.0156,0.0172
+val,tb3_autorace_bag_lights_on__000011.png,whole image dark,0.0906,0.0188,0.0156
+val,tb3_autorace_bag_lights_on__000011.png,floor glare,0.0594,0.0156,0.0125
+val,tb3_autorace_bag_lights_on__000019.png,original,0.0187,0.0062,0.0062
+val,tb3_autorace_bag_lights_on__000019.png,left half dark,0.4062,0.0062,0.0031
+val,tb3_autorace_bag_lights_on__000019.png,right half dark,0.2000,0.0187,0.0062
+val,tb3_autorace_bag_lights_on__000019.png,whole image dark,0.4313,0.0187,0.0062
+val,tb3_autorace_bag_lights_on__000019.png,floor glare,0.0219,0.0031,0.0000
+val,tb3_autorace_bag_lights_on__000020.png,original,0.0094,0.0031,0.0031
+val,tb3_autorace_bag_lights_on__000020.png,left half dark,0.2406,0.0000,0.0031
+val,tb3_autorace_bag_lights_on__000020.png,right half dark,0.1962,0.0000,0.0031
+val,tb3_autorace_bag_lights_on__000020.png,whole image dark,0.0031,0.0031,0.0063
+val,tb3_autorace_bag_lights_on__000020.png,floor glare,0.0094,0.0047,0.0063
+val,tb3_autorace_bag_lights_on__000029.png,original,0.0062,0.0031,0.0031
+val,tb3_autorace_bag_lights_on__000029.png,left half dark,0.0375,0.0031,0.0031
+val,tb3_autorace_bag_lights_on__000029.png,right half dark,0.0462,0.0000,0.0031
+val,tb3_autorace_bag_lights_on__000029.png,whole image dark,0.0031,0.0000,0.0031
+val,tb3_autorace_bag_lights_on__000029.png,floor glare,0.0437,0.0031,0.0031
+val,tb3_autorace_circle_ground_lights_off__000006.png,original,0.1781,0.0094,0.0125
+val,tb3_autorace_circle_ground_lights_off__000006.png,left half dark,0.0306,0.0094,0.0125
+val,tb3_autorace_circle_ground_lights_off__000006.png,right half dark,0.6375,0.0094,0.0109
+val,tb3_autorace_circle_ground_lights_off__000006.png,whole image dark,2.0000,0.0094,0.0125
+val,tb3_autorace_circle_ground_lights_off__000006.png,floor glare,0.3531,0.0094,0.0125
+val,tb3_autorace_circle_ground_lights_off__000009.png,original,0.0094,0.0094,0.0125
+val,tb3_autorace_circle_ground_lights_off__000009.png,left half dark,0.0306,0.0125,0.0125
+val,tb3_autorace_circle_ground_lights_off__000009.png,right half dark,0.0181,0.0062,0.0109
+val,tb3_autorace_circle_ground_lights_off__000009.png,whole image dark,2.0000,0.0094,0.0109
+val,tb3_autorace_circle_ground_lights_off__000009.png,floor glare,0.0187,0.0094,0.0094
+val,tb3_autorace_circle_ground_lights_off__000014.png,original,0.0400,0.0000,0.0000
+val,tb3_autorace_circle_ground_lights_off__000014.png,left half dark,0.2788,0.0031,0.0000
+val,tb3_autorace_circle_ground_lights_off__000014.png,right half dark,0.0587,0.0000,0.0031
+val,tb3_autorace_circle_ground_lights_off__000014.png,whole image dark,0.0281,0.0000,0.0031
+val,tb3_autorace_circle_ground_lights_off__000014.png,floor glare,0.0400,0.0016,0.0000
+val,tb3_autorace_circle_ground_lights_off_inverse__000002.png,original,0.0906,0.0187,0.0187
+val,tb3_autorace_circle_ground_lights_off_inverse__000002.png,left half dark,0.0275,0.0187,0.0219
+val,tb3_autorace_circle_ground_lights_off_inverse__000002.png,right half dark,0.0525,0.0203,0.0187
+val,tb3_autorace_circle_ground_lights_off_inverse__000002.png,whole image dark,2.0000,0.0219,0.0187
+val,tb3_autorace_circle_ground_lights_off_inverse__000002.png,floor glare,0.0462,0.0187,0.0187
+val,tb3_autorace_circle_ground_lights_off_inverse__000003.png,original,0.0994,0.0250,0.0281
+val,tb3_autorace_circle_ground_lights_off_inverse__000003.png,left half dark,0.1494,0.0281,0.0281
+val,tb3_autorace_circle_ground_lights_off_inverse__000003.png,right half dark,0.7781,0.0219,0.0250
+val,tb3_autorace_circle_ground_lights_off_inverse__000003.png,whole image dark,2.0000,0.0250,0.0250
+val,tb3_autorace_circle_ground_lights_off_inverse__000003.png,floor glare,0.0869,0.0234,0.0281
+val,tb3_autorace_circle_ground_lights_off_inverse__000011.png,original,0.0062,0.0062,0.0062
+val,tb3_autorace_circle_ground_lights_off_inverse__000011.png,left half dark,0.0244,0.0094,0.0062
+val,tb3_autorace_circle_ground_lights_off_inverse__000011.png,right half dark,0.0150,0.0047,0.0031
+val,tb3_autorace_circle_ground_lights_off_inverse__000011.png,whole image dark,0.0219,0.0062,0.0031
+val,tb3_autorace_circle_ground_lights_off_inverse__000011.png,floor glare,0.0094,0.0062,0.0062
+val,tb3_autorace_circle_ground_lights_on__000000.png,original,0.0234,0.0266,0.0266
+val,tb3_autorace_circle_ground_lights_on__000000.png,left half dark,0.0009,0.0266,0.0234
+val,tb3_autorace_circle_ground_lights_on__000000.png,right half dark,0.0478,0.0297,0.0266
+val,tb3_autorace_circle_ground_lights_on__000000.png,whole image dark,0.0359,0.0297,0.0234
+val,tb3_autorace_circle_ground_lights_on__000000.png,floor glare,0.0516,0.0266,0.0266
+val,tb3_autorace_circle_ground_lights_on__000008.png,original,0.0094,0.0156,0.0125
+val,tb3_autorace_circle_ground_lights_on__000008.png,left half dark,0.1469,0.0156,0.0125
+val,tb3_autorace_circle_ground_lights_on__000008.png,right half dark,0.0650,0.0156,0.0125
+val,tb3_autorace_circle_ground_lights_on__000008.png,whole image dark,0.0781,0.0172,0.0125
+val,tb3_autorace_circle_ground_lights_on__000008.png,floor glare,0.0094,0.0156,0.0125
+val,tb3_autorace_circle_ground_lights_on__000010.png,original,0.0000,0.0031,0.0000
+val,tb3_autorace_circle_ground_lights_on__000010.png,left half dark,0.0212,0.0000,0.0000
+val,tb3_autorace_circle_ground_lights_on__000010.png,right half dark,0.0275,0.0031,0.0031
+val,tb3_autorace_circle_ground_lights_on__000010.png,whole image dark,0.0031,0.0031,0.0031
+val,tb3_autorace_circle_ground_lights_on__000010.png,floor glare,0.0312,0.0031,0.0000
+val,tb3_autorace_circle_ground_lights_on__000016.png,original,0.0094,0.0219,0.0250
+val,tb3_autorace_circle_ground_lights_on__000016.png,left half dark,0.0337,0.0250,0.0250
+val,tb3_autorace_circle_ground_lights_on__000016.png,right half dark,0.0150,0.0250,0.0250
+val,tb3_autorace_circle_ground_lights_on__000016.png,whole image dark,0.0125,0.0281,0.0250
+val,tb3_autorace_circle_ground_lights_on__000016.png,floor glare,0.0094,0.0219,0.0250
+val,tb3_autorace_circle_ground_lights_on_inverse__000003.png,original,0.0094,0.0031,0.0031
+val,tb3_autorace_circle_ground_lights_on_inverse__000003.png,left half dark,0.0994,0.0031,0.0094
+val,tb3_autorace_circle_ground_lights_on_inverse__000003.png,right half dark,0.8750,0.0031,0.0063
+val,tb3_autorace_circle_ground_lights_on_inverse__000003.png,whole image dark,0.0906,0.0063,0.0094
+val,tb3_autorace_circle_ground_lights_on_inverse__000003.png,floor glare,0.0063,0.0031,0.0031
+val,tb3_autorace_circle_ground_lights_on_inverse__000010.png,original,0.0156,0.0062,0.0062
+val,tb3_autorace_circle_ground_lights_on_inverse__000010.png,left half dark,0.0837,0.0062,0.0062
+val,tb3_autorace_circle_ground_lights_on_inverse__000010.png,right half dark,0.1969,0.0031,0.0031
+val,tb3_autorace_circle_ground_lights_on_inverse__000010.png,whole image dark,0.0156,0.0047,0.0062
+val,tb3_autorace_circle_ground_lights_on_inverse__000010.png,floor glare,0.0656,0.0062,0.0078
+val,tb3_autorace_circle_ground_lights_on_inverse__000013.png,original,0.0203,0.0234,0.0203
+val,tb3_autorace_circle_ground_lights_on_inverse__000013.png,left half dark,0.0916,0.0219,0.0203
+val,tb3_autorace_circle_ground_lights_on_inverse__000013.png,right half dark,0.2422,0.0203,0.0172
+val,tb3_autorace_circle_ground_lights_on_inverse__000013.png,whole image dark,0.0203,0.0219,0.0203
+val,tb3_autorace_circle_ground_lights_on_inverse__000013.png,floor glare,0.0203,0.0234,0.0203
+val,tb3_autorace_circle_lights_off__000001.png,original,0.1694,0.0656,0.0812
+val,tb3_autorace_circle_lights_off__000001.png,left half dark,0.0681,0.0625,0.0812
+val,tb3_autorace_circle_lights_off__000001.png,right half dark,0.1563,0.0562,0.0812
+val,tb3_autorace_circle_lights_off__000001.png,whole image dark,2.0000,0.0625,0.0750
+val,tb3_autorace_circle_lights_off__000001.png,floor glare,0.0625,0.0656,0.0812
+val,tb3_autorace_circle_lights_off__000007.png,original,0.0150,0.0031,0.0031
+val,tb3_autorace_circle_lights_off__000007.png,left half dark,0.0150,0.0094,0.0063
+val,tb3_autorace_circle_lights_off__000007.png,right half dark,0.5975,0.0031,0.0031
+val,tb3_autorace_circle_lights_off__000007.png,whole image dark,2.0000,0.0094,0.0063
+val,tb3_autorace_circle_lights_off__000007.png,floor glare,0.0500,0.0063,0.0047
+val,tb3_autorace_circle_lights_off__000009.png,original,0.0875,0.0094,0.0062
+val,tb3_autorace_circle_lights_off__000009.png,left half dark,0.0525,0.0156,0.0062
+val,tb3_autorace_circle_lights_off__000009.png,right half dark,0.2400,0.0062,0.0000
+val,tb3_autorace_circle_lights_off__000009.png,whole image dark,2.0000,0.0094,0.0031
+val,tb3_autorace_circle_lights_off__000009.png,floor glare,0.0875,0.0094,0.0031
+val,tb3_autorace_circle_lights_off__000011.png,original,0.0125,0.0219,0.0219
+val,tb3_autorace_circle_lights_off__000011.png,left half dark,0.0462,0.0250,0.0250
+val,tb3_autorace_circle_lights_off__000011.png,right half dark,0.0494,0.0219,0.0219
+val,tb3_autorace_circle_lights_off__000011.png,whole image dark,2.0000,0.0250,0.0250
+val,tb3_autorace_circle_lights_off__000011.png,floor glare,0.0125,0.0219,0.0219
+val,tb3_autorace_circle_lights_off__000019.png,original,0.0078,0.0063,0.0063
+val,tb3_autorace_circle_lights_off__000019.png,left half dark,0.0119,0.0063,0.0063
+val,tb3_autorace_circle_lights_off__000019.png,right half dark,0.0244,0.0063,0.0063
+val,tb3_autorace_circle_lights_off__000019.png,whole image dark,0.0244,0.0063,0.0063
+val,tb3_autorace_circle_lights_off__000019.png,floor glare,0.0031,0.0063,0.0063
+val,tb3_autorace_circle_lights_off_inverse__000011.png,original,0.0625,0.0125,0.0187
+val,tb3_autorace_circle_lights_off_inverse__000011.png,left half dark,0.2494,0.0156,0.0187
+val,tb3_autorace_circle_lights_off_inverse__000011.png,right half dark,0.5250,0.0094,0.0187
+val,tb3_autorace_circle_lights_off_inverse__000011.png,whole image dark,2.0000,0.0156,0.0187
+val,tb3_autorace_circle_lights_off_inverse__000011.png,floor glare,0.1469,0.0125,0.0219
+val,tb3_autorace_circle_lights_off_inverse__000014.png,original,0.0031,0.0188,0.0188
+val,tb3_autorace_circle_lights_off_inverse__000014.png,left half dark,0.1181,0.0188,0.0156
+val,tb3_autorace_circle_lights_off_inverse__000014.png,right half dark,0.2953,0.0188,0.0188
+val,tb3_autorace_circle_lights_off_inverse__000014.png,whole image dark,2.0000,0.0188,0.0156
+val,tb3_autorace_circle_lights_off_inverse__000014.png,floor glare,0.0031,0.0188,0.0188
+val,tb3_autorace_circle_lights_off_inverse__000016.png,original,0.0125,0.0000,0.0031
+val,tb3_autorace_circle_lights_off_inverse__000016.png,left half dark,0.0150,0.0000,0.0031
+val,tb3_autorace_circle_lights_off_inverse__000016.png,right half dark,0.0400,0.0031,0.0062
+val,tb3_autorace_circle_lights_off_inverse__000016.png,whole image dark,0.0125,0.0031,0.0062
+val,tb3_autorace_circle_lights_off_inverse__000016.png,floor glare,0.0125,0.0000,0.0031
+val,tb3_autorace_circle_lights_off_inverse__000018.png,original,0.0063,0.0031,0.0031
+val,tb3_autorace_circle_lights_off_inverse__000018.png,left half dark,0.4406,0.0000,0.0031
+val,tb3_autorace_circle_lights_off_inverse__000018.png,right half dark,0.0119,0.0063,0.0063
+val,tb3_autorace_circle_lights_off_inverse__000018.png,whole image dark,0.0119,0.0031,0.0063
+val,tb3_autorace_circle_lights_off_inverse__000018.png,floor glare,0.0156,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000008.png,original,0.0281,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000008.png,left half dark,0.0288,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000008.png,right half dark,0.0275,0.0000,0.0031
+val,tb3_autorace_circle_lights_on__000008.png,whole image dark,0.0225,0.0000,0.0031
+val,tb3_autorace_circle_lights_on__000008.png,floor glare,0.0250,0.0031,0.0016
+val,tb3_autorace_circle_lights_on__000010.png,original,0.0141,0.0141,0.0109
+val,tb3_autorace_circle_lights_on__000010.png,left half dark,0.0197,0.0141,0.0109
+val,tb3_autorace_circle_lights_on__000010.png,right half dark,0.0666,0.0141,0.0141
+val,tb3_autorace_circle_lights_on__000010.png,whole image dark,0.0322,0.0141,0.0141
+val,tb3_autorace_circle_lights_on__000010.png,floor glare,0.0172,0.0141,0.0109
+val,tb3_autorace_circle_lights_on__000016.png,original,0.0031,0.0047,0.0031
+val,tb3_autorace_circle_lights_on__000016.png,left half dark,0.0781,0.0063,0.0063
+val,tb3_autorace_circle_lights_on__000016.png,right half dark,0.1587,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000016.png,whole image dark,0.0281,0.0047,0.0063
+val,tb3_autorace_circle_lights_on__000016.png,floor glare,0.0031,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000024.png,original,0.0000,0.0000,0.0000
+val,tb3_autorace_circle_lights_on__000024.png,left half dark,0.1344,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000024.png,right half dark,0.0150,0.0000,0.0000
+val,tb3_autorace_circle_lights_on__000024.png,whole image dark,0.0156,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000024.png,floor glare,0.0063,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000025.png,original,0.0094,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000025.png,left half dark,0.0337,0.0031,0.0031
+val,tb3_autorace_circle_lights_on__000025.png,right half dark,0.0087,0.0000,0.0031
+val,tb3_autorace_circle_lights_on__000025.png,whole image dark,0.0094,0.0000,0.0000
+val,tb3_autorace_circle_lights_on__000025.png,floor glare,0.0094,0.0031,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000003.png,original,0.9688,0.0000,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000003.png,left half dark,0.0212,0.0016,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000003.png,right half dark,0.9688,0.0031,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000003.png,whole image dark,0.9688,0.0000,0.0000
+val,tb3_autorace_circle_lights_on_inverse__000003.png,floor glare,0.0781,0.0016,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000012.png,original,0.0000,0.0031,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000012.png,left half dark,0.0369,0.0078,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000012.png,right half dark,0.0531,0.0031,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000012.png,whole image dark,0.0375,0.0062,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000012.png,floor glare,0.0031,0.0031,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000020.png,original,0.0109,0.0062,0.0062
+val,tb3_autorace_circle_lights_on_inverse__000020.png,left half dark,0.0275,0.0094,0.0062
+val,tb3_autorace_circle_lights_on_inverse__000020.png,right half dark,0.0781,0.0031,0.0062
+val,tb3_autorace_circle_lights_on_inverse__000020.png,whole image dark,0.0422,0.0062,0.0062
+val,tb3_autorace_circle_lights_on_inverse__000020.png,floor glare,0.0062,0.0062,0.0062
+val,tb3_autorace_circle_lights_on_inverse__000021.png,original,0.0031,0.0094,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000021.png,left half dark,0.1306,0.0094,0.0125
+val,tb3_autorace_circle_lights_on_inverse__000021.png,right half dark,0.3125,0.0063,0.0094
+val,tb3_autorace_circle_lights_on_inverse__000021.png,whole image dark,0.0625,0.0063,0.0125
+val,tb3_autorace_circle_lights_on_inverse__000021.png,floor glare,0.0375,0.0125,0.0125
+val,tb3_autorace_circle_lights_on_inverse__000022.png,original,0.0187,0.0062,0.0062
+val,tb3_autorace_circle_lights_on_inverse__000022.png,left half dark,0.6109,0.0031,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000022.png,right half dark,0.2219,0.0031,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000022.png,whole image dark,0.0125,0.0031,0.0031
+val,tb3_autorace_circle_lights_on_inverse__000022.png,floor glare,0.0156,0.0062,0.0062
+val,tb3_autorace_lights_off_inverse__000000.png,original,0.0156,0.0031,0.0031
+val,tb3_autorace_lights_off_inverse__000000.png,left half dark,0.0212,0.0031,0.0031
+val,tb3_autorace_lights_off_inverse__000000.png,right half dark,0.0525,0.0000,0.0031
+val,tb3_autorace_lights_off_inverse__000000.png,whole image dark,2.0000,0.0000,0.0031
+val,tb3_autorace_lights_off_inverse__000000.png,floor glare,0.0281,0.0031,0.0031
+val,tb3_autorace_lights_off_inverse__000002.png,original,0.0187,0.0156,0.0188
+val,tb3_autorace_lights_off_inverse__000002.png,left half dark,0.1337,0.0156,0.0188
+val,tb3_autorace_lights_off_inverse__000002.png,right half dark,0.1937,0.0125,0.0219
+val,tb3_autorace_lights_off_inverse__000002.png,whole image dark,2.0000,0.0156,0.0188
+val,tb3_autorace_lights_off_inverse__000002.png,floor glare,0.0187,0.0156,0.0203
+val,tb3_autorace_lights_off_inverse__000005.png,original,0.0525,0.0000,0.0063
+val,tb3_autorace_lights_off_inverse__000005.png,left half dark,0.0525,0.0000,0.0094
+val,tb3_autorace_lights_off_inverse__000005.png,right half dark,2.0000,0.0031,0.0063
+val,tb3_autorace_lights_off_inverse__000005.png,whole image dark,0.5131,0.0063,0.0094
+val,tb3_autorace_lights_off_inverse__000005.png,floor glare,0.0525,0.0031,0.0063
+val,tb3_autorace_lights_off_inverse__000007.png,original,0.1212,0.0344,0.0406
+val,tb3_autorace_lights_off_inverse__000007.png,left half dark,0.1212,0.0313,0.0344
+val,tb3_autorace_lights_off_inverse__000007.png,right half dark,0.3163,0.0344,0.0406
+val,tb3_autorace_lights_off_inverse__000007.png,whole image dark,0.4850,0.0375,0.0375
+val,tb3_autorace_lights_off_inverse__000007.png,floor glare,0.1212,0.0344,0.0406
+val,tb3_autorace_lights_off_inverse__000013.png,original,0.0156,0.0609,0.0656
+val,tb3_autorace_lights_off_inverse__000013.png,left half dark,0.1275,0.0641,0.0703
+val,tb3_autorace_lights_off_inverse__000013.png,right half dark,0.0962,0.0594,0.0656
+val,tb3_autorace_lights_off_inverse__000013.png,whole image dark,2.0000,0.0672,0.0688
+val,tb3_autorace_lights_off_inverse__000013.png,floor glare,0.0156,0.0609,0.0688
+val,tb3_autorace_lights_off_inverse__000024.png,original,0.0141,0.0141,0.0078
+val,tb3_autorace_lights_off_inverse__000024.png,left half dark,0.0572,0.0187,0.0078
+val,tb3_autorace_lights_off_inverse__000024.png,right half dark,0.0297,0.0141,0.0078
+val,tb3_autorace_lights_off_inverse__000024.png,whole image dark,0.0391,0.0203,0.0109
+val,tb3_autorace_lights_off_inverse__000024.png,floor glare,0.0172,0.0141,0.0078
+val,tb3_autorace_lights_on_inverse__000005.png,original,0.0525,0.0312,0.0281
+val,tb3_autorace_lights_on_inverse__000005.png,left half dark,0.0525,0.0344,0.0344
+val,tb3_autorace_lights_on_inverse__000005.png,right half dark,0.0875,0.0312,0.0281
+val,tb3_autorace_lights_on_inverse__000005.png,whole image dark,0.2781,0.0312,0.0375
+val,tb3_autorace_lights_on_inverse__000005.png,floor glare,0.0656,0.0281,0.0250
+val,tb3_autorace_lights_on_inverse__000015.png,original,0.0344,0.0500,0.0563
+val,tb3_autorace_lights_on_inverse__000015.png,left half dark,0.1869,0.0563,0.0594
+val,tb3_autorace_lights_on_inverse__000015.png,right half dark,0.3219,0.0469,0.0500
+val,tb3_autorace_lights_on_inverse__000015.png,whole image dark,0.1297,0.0531,0.0594
+val,tb3_autorace_lights_on_inverse__000015.png,floor glare,0.0312,0.0531,0.0594
+val,tb3_autorace_lights_on_inverse__000016.png,original,0.0375,0.0156,0.0187
+val,tb3_autorace_lights_on_inverse__000016.png,left half dark,0.2025,0.0187,0.0219
+val,tb3_autorace_lights_on_inverse__000016.png,right half dark,0.3062,0.0125,0.0156
+val,tb3_autorace_lights_on_inverse__000016.png,whole image dark,0.0312,0.0156,0.0187
+val,tb3_autorace_lights_on_inverse__000016.png,floor glare,0.0375,0.0156,0.0187
+val,tb3_autorace_lights_on_inverse__000018.png,original,0.0406,0.0156,0.0125
+val,tb3_autorace_lights_on_inverse__000018.png,left half dark,0.2156,0.0156,0.0094
+val,tb3_autorace_lights_on_inverse__000018.png,right half dark,0.2181,0.0187,0.0031
+val,tb3_autorace_lights_on_inverse__000018.png,whole image dark,0.0500,0.0187,0.0000
+val,tb3_autorace_lights_on_inverse__000018.png,floor glare,0.0400,0.0156,0.0156
+val,tb3_autorace_lights_on_inverse__000022.png,original,0.0031,0.0031,0.0047
+val,tb3_autorace_lights_on_inverse__000022.png,left half dark,0.0431,0.0031,0.0062
+val,tb3_autorace_lights_on_inverse__000022.png,right half dark,0.1375,0.0062,0.0062
+val,tb3_autorace_lights_on_inverse__000022.png,whole image dark,0.0125,0.0031,0.0031
+val,tb3_autorace_lights_on_inverse__000022.png,floor glare,0.0031,0.0031,0.0047
+test,tb3_autorace_bag_lights_off__000001.png,original,0.0063,0.0281,0.0312
+test,tb3_autorace_bag_lights_off__000001.png,left half dark,0.3312,0.0250,0.0281
+test,tb3_autorace_bag_lights_off__000001.png,right half dark,0.1837,0.0312,0.0312
+test,tb3_autorace_bag_lights_off__000001.png,whole image dark,0.1400,0.0281,0.0312
+test,tb3_autorace_bag_lights_off__000001.png,floor glare,0.0031,0.0250,0.0312
+test,tb3_autorace_bag_lights_off__000008.png,original,0.4631,0.0250,0.0219
+test,tb3_autorace_bag_lights_off__000008.png,left half dark,0.2038,0.0187,0.0219
+test,tb3_autorace_bag_lights_off__000008.png,right half dark,2.0000,0.0250,0.0219
+test,tb3_autorace_bag_lights_off__000008.png,whole image dark,2.0000,0.0219,0.0219
+test,tb3_autorace_bag_lights_off__000008.png,floor glare,0.2750,0.0219,0.0219
+test,tb3_autorace_bag_lights_off__000015.png,original,1.1344,0.0125,0.0125
+test,tb3_autorace_bag_lights_off__000015.png,left half dark,0.0619,0.0125,0.0094
+test,tb3_autorace_bag_lights_off__000015.png,right half dark,1.1344,0.0125,0.0125
+test,tb3_autorace_bag_lights_off__000015.png,whole image dark,2.0000,0.0125,0.0094
+test,tb3_autorace_bag_lights_off__000015.png,floor glare,0.2694,0.0187,0.0156
+test,tb3_autorace_bag_lights_off__000016.png,original,1.0281,0.0250,0.0250
+test,tb3_autorace_bag_lights_off__000016.png,left half dark,0.0806,0.0281,0.0203
+test,tb3_autorace_bag_lights_off__000016.png,right half dark,1.0281,0.0219,0.0281
+test,tb3_autorace_bag_lights_off__000016.png,whole image dark,2.0000,0.0250,0.0250
+test,tb3_autorace_bag_lights_off__000016.png,floor glare,1.0281,0.0250,0.0250
+test,tb3_autorace_bag_lights_off__000018.png,original,0.4984,0.0141,0.0141
+test,tb3_autorace_bag_lights_off__000018.png,left half dark,0.2291,0.0109,0.0078
+test,tb3_autorace_bag_lights_off__000018.png,right half dark,0.5078,0.0172,0.0109
+test,tb3_autorace_bag_lights_off__000018.png,whole image dark,0.7109,0.0203,0.0078
+test,tb3_autorace_bag_lights_off__000018.png,floor glare,0.2219,0.0141,0.0078
+test,tb3_autorace_bag_lights_off__000044.png,original,0.0141,0.0281,0.0312
+test,tb3_autorace_bag_lights_off__000044.png,left half dark,0.0369,0.0266,0.0281
+test,tb3_autorace_bag_lights_off__000044.png,right half dark,0.5250,0.0312,0.0312
+test,tb3_autorace_bag_lights_off__000044.png,whole image dark,2.0000,0.0281,0.0281
+test,tb3_autorace_bag_lights_off__000044.png,floor glare,0.0031,0.0281,0.0312
+test,tb3_autorace_lights_off_inverse__000003.png,original,0.1525,0.0078,0.0156
+test,tb3_autorace_lights_off_inverse__000003.png,left half dark,0.2337,0.0094,0.0156
+test,tb3_autorace_lights_off_inverse__000003.png,right half dark,0.3725,0.0062,0.0156
+test,tb3_autorace_lights_off_inverse__000003.png,whole image dark,0.0025,0.0094,0.0156
+test,tb3_autorace_lights_off_inverse__000003.png,floor glare,0.0400,0.0062,0.0156
+test,tb3_autorace_lights_off_inverse__000017.png,original,0.0063,0.0094,0.0094
+test,tb3_autorace_lights_off_inverse__000017.png,left half dark,0.0681,0.0094,0.0094
+test,tb3_autorace_lights_off_inverse__000017.png,right half dark,0.2750,0.0094,0.0094
+test,tb3_autorace_lights_off_inverse__000017.png,whole image dark,2.0000,0.0094,0.0094
+test,tb3_autorace_lights_off_inverse__000017.png,floor glare,0.0000,0.0094,0.0094
+test,tb3_autorace_lights_off_inverse__000020.png,original,0.0219,0.0000,0.0031
+test,tb3_autorace_lights_off_inverse__000020.png,left half dark,0.1744,0.0031,0.0063
+test,tb3_autorace_lights_off_inverse__000020.png,right half dark,0.2406,0.0031,0.0000
+test,tb3_autorace_lights_off_inverse__000020.png,whole image dark,0.0094,0.0000,0.0063
+test,tb3_autorace_lights_off_inverse__000020.png,floor glare,0.0094,0.0000,0.0031
+test,tb3_autorace_lights_off_inverse__000026.png,original,0.0063,0.0000,0.0000
+test,tb3_autorace_lights_off_inverse__000026.png,left half dark,0.0244,0.0031,0.0016
+test,tb3_autorace_lights_off_inverse__000026.png,right half dark,0.0431,0.0000,0.0000
+test,tb3_autorace_lights_off_inverse__000026.png,whole image dark,0.0556,0.0000,0.0000
+test,tb3_autorace_lights_off_inverse__000026.png,floor glare,0.0219,0.0000,0.0031
+test,tb3_autorace_lights_on_inverse__000001.png,original,0.0281,0.0062,0.0125
+test,tb3_autorace_lights_on_inverse__000001.png,left half dark,0.1556,0.0062,0.0156
+test,tb3_autorace_lights_on_inverse__000001.png,right half dark,0.4938,0.0062,0.0094
+test,tb3_autorace_lights_on_inverse__000001.png,whole image dark,0.0781,0.0062,0.0156
+test,tb3_autorace_lights_on_inverse__000001.png,floor glare,0.0281,0.0094,0.0156
+test,tb3_autorace_lights_on_inverse__000010.png,original,0.0000,0.0031,0.0031
+test,tb3_autorace_lights_on_inverse__000010.png,left half dark,0.1775,0.0063,0.0000
+test,tb3_autorace_lights_on_inverse__000010.png,right half dark,0.3156,0.0047,0.0031
+test,tb3_autorace_lights_on_inverse__000010.png,whole image dark,0.1484,0.0063,0.0000
+test,tb3_autorace_lights_on_inverse__000010.png,floor glare,0.0281,0.0016,0.0062
+test,tb3_autorace_lights_on_inverse__000023.png,original,0.0125,0.0000,0.0031
+test,tb3_autorace_lights_on_inverse__000023.png,left half dark,0.0119,0.0000,0.0000
+test,tb3_autorace_lights_on_inverse__000023.png,right half dark,0.0156,0.0031,0.0031
+test,tb3_autorace_lights_on_inverse__000023.png,whole image dark,0.0000,0.0000,0.0000
+test,tb3_autorace_lights_on_inverse__000023.png,floor glare,0.0125,0.0031,0.0031
+test,tb3_autorace_lights_on_inverse__000026.png,original,0.0063,0.0000,0.0031
+test,tb3_autorace_lights_on_inverse__000026.png,left half dark,0.0244,0.0000,0.0000
+test,tb3_autorace_lights_on_inverse__000026.png,right half dark,0.0594,0.0000,0.0031
+test,tb3_autorace_lights_on_inverse__000026.png,whole image dark,0.0062,0.0000,0.0031
+test,tb3_autorace_lights_on_inverse__000026.png,floor glare,0.0094,0.0031,0.0031

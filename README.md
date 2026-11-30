@@ -375,5 +375,5 @@ Theodore Petrick Reimmer & Muhammad Waqas Ahsan
 
 Prof J. Rodriguez and Raphael Duverne. The training dataset of Part 2 (`turtlebot3_autorace_dataset_to_fill`) was provided by the course.
 
-AI assistance: the code, the scripts and this README were developed with the help of an AI assistant (Claude, Anthropic).
+
 

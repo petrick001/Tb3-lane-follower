@@ -4,7 +4,7 @@
   <name>tb3_lane_follower</name>
   <version>0.1.0</version>
   <description>TurtleBot3 AutoRace Part I: camera-only lane following (yellow left / white right) in ROS2 Humble.</description>
-  <maintainer email="you@example.com">Theo Reimmer</maintainer>
+  <maintainer email="petreimmer@gmail.com">Theo Reimmer</maintainer>
   <license>MIT</license>
 
   <depend>rclpy</depend>

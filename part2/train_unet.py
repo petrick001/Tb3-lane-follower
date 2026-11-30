@@ -278,7 +278,7 @@ def evaluate(model, loader, device, class_weights):
 
 
 # =============================================================================
-# 4. PICTURE of the predictions (for you and for the report)
+# 4. PICTURE of the predictions 
 # =============================================================================
 def save_prediction_picture(model, dataset, device, path, count=8):
     """Rows of: image | true mask | predicted mask."""

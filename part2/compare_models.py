@@ -43,9 +43,9 @@ from evaluate import (lane_error_from_masks, yellow_is_on_left, unet_masks,   # 
                       BAD_ERROR, PROC_WIDTH, PROC_HEIGHT)
 
 
-# =============================================================================
+
 # The lighting problems
-# =============================================================================
+
 def darken_side(image, side, factor):
     """Multiply one side of the picture by `factor` (0.3 = much darker). Soft edge in the middle."""
     height, width = image.shape[:2]

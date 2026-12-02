@@ -71,9 +71,9 @@ def make_conditions(index):
     }
 
 
-# =============================================================================
+
 # Loading the models and measuring
-# =============================================================================
+
 def load_model(path, device):
     checkpoint = torch.load(os.path.expanduser(path), map_location=device, weights_only=True)
     model = UNetResNet18(pretrained=False).to(device)

@@ -22,9 +22,9 @@ IMAGENET_MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 IMAGENET_STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
 
 
-# =============================================================================
+
 # The network (same as in part2/train_unet.py)
-# =============================================================================
+
 class DoubleConv(nn.Module):
     """Two 3x3 convolutions, each followed by batch normalisation and ReLU."""
 
@@ -80,9 +80,9 @@ class UNetResNet18(nn.Module):
         return F.interpolate(self.head(d0), size=size, mode="bilinear", align_corners=False)
 
 
-# =============================================================================
+
 # The detector used by the ROS node
-# =============================================================================
+
 class UNetDetector:
     def __init__(self, weights_path):
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

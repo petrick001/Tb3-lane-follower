@@ -1,12 +1,4 @@
-"""Make one picture that shows images with their masks on top, to check the labels by eye.
 
-Yellow-ish overlay = yellow line mask, blue overlay = white line mask.
-
-Usage (from the repo folder):
-    python3 part2/check_masks.py  CLEAN_DATASET_DIR  SPLIT  OUTPUT_JPG
-Example:
-    python3 part2/check_masks.py ~/part2_data/clean val /tmp/check_val.jpg
-"""
 import os
 import random
 import sys

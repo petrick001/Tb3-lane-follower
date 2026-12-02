@@ -1,14 +1,4 @@
-"""Pure-OpenCV lane detector (no ROS imports, so it can be tested offline).
 
-Basic classical algorithm:
-  1. Per-frame brightness normalisation (so lights-on and lights-off both work)
-  2. HSV threshold -> yellow mask and white mask, only below the horizon (ROI)
-  3. Remove big bright blobs (windows / glare): painted lines are thin
-  4. Look at a horizontal band near the bottom; line x = median x of its pixels
-  5. Lane centre = midpoint of both lines (or one line +/- half lane width)
-  6. error = lane centre offset from image centre, normalised to [-1, 1]
-     (error > 0  ->  lane centre is to the RIGHT of the robot -> turn right)
-"""
 from dataclasses import dataclass
 from typing import Optional, Tuple
 

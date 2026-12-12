@@ -195,6 +195,23 @@ Part 2 is how the lines are found, and the two can be compared fairly.
 camera image --> U-Net --> yellow / white line masks --> lane error --> PD controller --> /cmd_vel
 ```
 
+![Pipeline](media/figures/fig01_pipeline.png)
+
+**Result in one sentence.** On 75 validation and test images the U-Net's lane error is 0.013 on average, with no
+bad frame (an error above 0.15) in the normal pictures or in four conditions with worse lighting; the Part 1 colour
+detector has 10 bad frames in the normal pictures and up to 40 out of 75 when the lighting is worse. These are
+results on the dataset: on the robot we have videos and informal observations, not counted laps (see the limitations).
+
+**Documentation:** [1. Method](docs/01_method.md) · [2. Implementation](docs/02_implementation.md) ·
+[3. Dataset and training](docs/03_dataset_and_training.md) · [4. Results](docs/04_results.md) ·
+[5. Limitations](docs/05_limitations.md) · [6. Reproduce](docs/06_reproduce.md)
+
+![Robot's eye view](media/figures/fig02_eye_view_geometry.png)
+
+*How the lane error is measured: only the green band near the robot is used. The lane centre c is the midpoint of the
+two lines (a) or, with one line visible, a fixed distance from it (b). The error e is the distance of c from the
+image axis. Equations: [docs/01_method.md](docs/01_method.md#13-from-the-lines-to-one-number-the-lane-error).*
+
 ## Demo
 
 The final U-Net in uneven lighting (some lights on, some off). The GIFs are shown at 2x speed, full length.
@@ -240,6 +257,11 @@ instead of JSON polygons) and writes one clean format: mask value 0 = background
 10 images have no yellow or no white line in the mask, probably because the line is out of view.
 The dataset itself is not stored in this repository.
 
+![Dataset](media/figures/fig03_dataset.png)
+
+*Images per recording scenario and split, and the share of pixels per class (the lines are only 3.3 % of the pixels).
+The splits share scenarios, and the test images come from only 3 of the 13 scenarios.*
+
 ## Model and training
 
 - **Model:** U-Net with a ResNet-18 encoder pretrained on ImageNet, 14.3 million parameters,
@@ -252,6 +274,14 @@ The dataset itself is not stored in this repository.
   one side of the picture is darker than the other, with a soft change or a sharp shadow edge, to imitate a
   room where only some lights are on. The first model (v1) was trained without it.
 
+![Augmentations](media/figures/fig09_augmentations.png)
+
+*Examples of the augmentations (the green ones are the uneven-lighting augmentation of the final model).*
+
+![Training curves](media/figures/fig04_training_curves.png)
+
+*Training and validation loss, and the validation score, of the two models. They behave almost identically.*
+
 ## Results
 
 ### Pixel overlap on the validation images
@@ -263,6 +293,11 @@ The dataset itself is not stored in this repository.
 
 The two models are equal. Example predictions (image | true mask | predicted mask):
 [part2/results/val_predictions_light.jpg](part2/results/val_predictions_light.jpg)
+
+![Confusion matrix](media/figures/fig07_confusion_matrix.png)
+
+*Pixel confusion matrix and per-class scores of the final model on the 75 validation and test images. Yellow and white
+are almost never confused with each other; the errors are thin and edge pixels of a line predicted as background.*
 
 ### Lane error on the dataset
 
@@ -282,6 +317,16 @@ than 0.15 or no lane is found.
 Time per image on the RTX A4000: colour detector 3.9 ms, U-Net 6.9 ms. The camera delivers about
 16 images per second (one every 62 ms), so neither is a bottleneck.
 
+![Lane error scatter](media/figures/fig08_lane_error_scatter.png)
+
+*Detected against true lane error. The U-Net is on the diagonal; the colour detector has outliers of -0.6 to -1.0
+where the truth is close to 0 (the robot would steer hard to the wrong side).*
+
+![Failures of the colour detector](media/figures/fig10_hsv_failures.png)
+
+*The four images where the colour detector is furthest from the truth: bright reflections and light areas are marked
+as white line (third column). The U-Net finds the lines in the same pictures (last column).*
+
 ### Stress test: bad lighting on purpose
 
 The dataset has no "only some lights on" pictures, so we made the lighting worse in a fixed, repeatable
@@ -296,6 +341,13 @@ way on all 75 validation and test images (bad frames out of 75 / mean error):
 | floor glare | 7 / 0.064 | 0 / 0.012 | 0 / 0.013 |
 
 ![Stress test](part2/results/stress_test/stress_test.jpg)
+
+![Stress test, cumulative curves](media/figures/fig05_stress_ecdf.png)
+
+*Share of the 75 pictures whose lane error is correct within x (a curve further to the left is better; the dotted line is
+the 0.15 limit).*
+
+![Stress test, summary](media/figures/fig06_stress_summary.png)
 
 The colour detector breaks under bad lighting and the U-Net does not. The two U-Nets are not different in
 this test, so it does not show that the uneven-lighting augmentation helps. (The test also favours v2 a
@@ -331,6 +383,9 @@ are informal observations, not a counted experiment (see the limitations).
 | `part2/compare_models.py` | stress test with bad lighting |
 | `part2/models/lane_unet_r18.pt` | final weights |
 | `part2/results/` | result tables and pictures |
+| `analysis/compute_final_metrics.py` | confusion matrix and lane errors of the final model |
+| `analysis/make_figures.py` | makes all figures in `media/figures/` from the data and the results |
+| `docs/` | method, implementation, dataset and training, results, limitations, how to reproduce |
 | `tb3_lane_follower/unet_detector.py` | the U-Net detector used by the ROS2 node |
 
 ## Run (Part 2)

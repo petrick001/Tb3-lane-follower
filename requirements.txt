@@ -1,0 +1,8 @@
+# Python packages of the offline tools (part2/ and analysis/).
+# The ROS 2 package itself needs ROS 2 Humble, rclpy, cv_bridge and numpy (see the README).
+torch==2.5.1
+torchvision==0.20.1
+numpy
+opencv-python
+matplotlib
+pandas
